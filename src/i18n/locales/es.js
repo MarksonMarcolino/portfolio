@@ -25,7 +25,6 @@ export default {
     },
     entries: {
       serena: { description: 'Plataforma de coordinación clínica para equipos brasileños de cuidados paliativos y hospice, construida con mi hermana para su tesis de residencia en geriatría. Evaluaciones ESAS-r, PPS y PAINAD, seguimiento de medicación, flujos multi-equipo, portales familiares y notas clínicas asistidas por IA. Conformidad LGPD y ANVISA. Interfaz en portugués.' },
-      nanoncore: { description: 'Plataforma de gestión de telecom e ISP. Gestión de fibra GPON, aprovisionamiento de equipos, monitoreo de red en tiempo real vía SNMP/SSH y dashboards de métricas.' },
       voz: { description: 'IA conversacional de voz auto-hospedada para portugués brasileño y español rioplatense. Pipeline de LLM + TTS con streaming para que el usuario escuche el audio antes de que el modelo termine de pensar. Corre enteramente en hardware local.' },
       clustering_utils: { description: 'Toolkit reutilizable de benchmark y visualización de clustering para Python.' },
       db_toolkit: { description: 'Toolkit Python liviano para PostgreSQL vía SSH con ejecución SQL paralela y pool de conexiones.' },
@@ -113,10 +112,6 @@ export default {
         title: 'Serena',
         description: 'Plataforma digital para coordinación de cuidados paliativos y hospice en Brasil, construida con mi hermana para su tesis de residencia en geriatría. Gestiona evaluaciones clínicas (ESAS-r, PPS, PAINAD), seguimiento de medicación, coordinación de equipo, portales familiares y decisiones clínicas asistidas por IA. Conformidad LGPD y ANVISA.',
       },
-      'nanoncore-2025': {
-        title: 'nanoncore',
-        description: 'Plataforma de gestión de telecom e ISP. Gestión de fibra GPON, aprovisionamiento de equipos, monitoreo de red en tiempo real vía SNMP/SSH y dashboards de métricas.',
-      },
       'voz-2026': {
         title: 'voz',
         description: 'IA conversacional de voz auto-hospedada para portugués brasileño y español rioplatense. Pipeline de LLM + TTS con streaming para que el usuario escuche el audio antes de que el modelo termine de pensar. Corre enteramente en hardware local. Open source.',
@@ -156,7 +151,7 @@ export default {
     entries: {
       'nature-2025': {
         title: 'Student dropout prediction through machine learning optimization: insights from moodle log data',
-        description: 'Aplicación de técnicas avanzadas de ML (Random Forest, XGBoost) para optimizar la predicción de riesgo de deserción a partir de datos de log de Moodle.',
+        description: 'Predicción de deserción y reprobación estudiantil a partir de logs de Moodle con CatBoost, usando ADASYN para el desbalance de clases y optimización multiobjetivo de hiperparámetros con NSGA-II.',
       },
       'springer-2025': {
         title: 'Understanding School Factors Related to Student Absenteeism in Brazilian Public High Schools: Insights for Educational Policy Through a Clustering Approach',
@@ -164,11 +159,11 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'Frameworks de calidad de datos para bases educativas nacionales, evaluando completitud, consistencia y precisión a escala para informar políticas públicas.',
+        description: 'Programa de calidad de datos basado en DMAIC para la base nacional de asistencia de la educación secundaria de Brasil (SGP): siete estudios de caso de reglas de validación, capacitación y auditorías que redujeron las inconsistencias.',
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
-        description: 'Algoritmos escalables de similitud de cadenas (Levenshtein, Jaro-Winkler) aplicados para reconciliar registros entre bases educativas nacionales con identificadores inconsistentes.',
+        description: 'Validación basada en Levenshtein de unos 7 millones de registros de estudiantes contra la base de datos de la Receita Federal de Brasil, eligiendo el umbral de similitud según la capacidad de revisión manual (80%).',
       },
       'blucher-2018': {
         title: 'A internalização do conhecimento em energia solar fotovoltaica por meio da gamificação de Ambientes Virtuais de Ensino e de Aprendizagem',
@@ -201,7 +196,6 @@ export default {
     },
     projects: {
       serena: 'plataforma de cuidados paliativos',
-      nanoncore: 'gestión de telecom ISP',
       voz: 'IA de voz para portugués brasileño',
     },
   },

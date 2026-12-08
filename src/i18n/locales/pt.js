@@ -25,7 +25,6 @@ export default {
     },
     entries: {
       serena: { description: 'Plataforma de coordenação clínica para equipes brasileiras de cuidados paliativos e hospice, construída com minha irmã para a tese dela de residência em geriatria. Avaliações ESAS-r, PPS e PAINAD, rastreamento de medicações, fluxos multi-equipe, portais familiares e notas clínicas assistidas por IA. Conformidade LGPD e ANVISA. Interface em português.' },
-      nanoncore: { description: 'Plataforma de gestão de telecom e ISP. Gerenciamento de fibra GPON, provisionamento de equipamentos, monitoramento de rede em tempo real via SNMP/SSH e dashboards de métricas.' },
       voz: { description: 'IA conversacional de voz auto-hospedada para português brasileiro e espanhol rioplatense. Pipeline de LLM + TTS com streaming para que o usuário ouça o áudio antes do modelo terminar de pensar. Roda inteiramente em hardware local.' },
       clustering_utils: { description: 'Toolkit reutilizável de benchmark e visualização de clustering para Python.' },
       db_toolkit: { description: 'Toolkit Python leve para PostgreSQL via SSH com execução SQL paralela e pool de conexões.' },
@@ -113,10 +112,6 @@ export default {
         title: 'Serena',
         description: 'Plataforma digital para coordenação de cuidados paliativos e hospice no Brasil, construída com minha irmã para a tese dela de residência em geriatria. Gerencia avaliações clínicas (ESAS-r, PPS, PAINAD), rastreamento de medicações, coordenação de equipe, portais familiares e decisões clínicas assistidas por IA. Conformidade LGPD e ANVISA.',
       },
-      'nanoncore-2025': {
-        title: 'nanoncore',
-        description: 'Plataforma de gestão de telecom e ISP. Gerenciamento de fibra GPON, provisionamento de equipamentos, monitoramento de rede em tempo real via SNMP/SSH e dashboards de métricas.',
-      },
       'voz-2026': {
         title: 'voz',
         description: 'IA conversacional de voz auto-hospedada para português brasileiro e espanhol rioplatense. Pipeline de LLM + TTS com streaming para que o usuário ouça o áudio antes do modelo terminar de pensar. Roda inteiramente em hardware local. Open source.',
@@ -156,7 +151,7 @@ export default {
     entries: {
       'nature-2025': {
         title: 'Student dropout prediction through machine learning optimization: insights from moodle log data',
-        description: 'Aplicação de técnicas avançadas de ML (Random Forest, XGBoost) para otimizar a predição de risco de evasão a partir de dados de log do Moodle.',
+        description: 'Predição de evasão e reprovação de estudantes a partir de logs do Moodle com CatBoost, usando ADASYN para o desbalanceamento de classes e otimização multiobjetivo de hiperparâmetros com NSGA-II.',
       },
       'springer-2025': {
         title: 'Understanding School Factors Related to Student Absenteeism in Brazilian Public High Schools: Insights for Educational Policy Through a Clustering Approach',
@@ -164,11 +159,11 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'Frameworks de qualidade de dados para bases educacionais nacionais, avaliando completude, consistência e precisão em escala para informar políticas públicas.',
+        description: 'Programa de qualidade de dados baseado em DMAIC para a base nacional de frequência do ensino médio do Brasil (SGP): sete estudos de caso de regras de validação, treinamentos e auditorias que reduziram inconsistências.',
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
-        description: 'Algoritmos escaláveis de similaridade de strings (Levenshtein, Jaro-Winkler) aplicados para reconciliar registros entre bases educacionais nacionais com identificadores inconsistentes.',
+        description: 'Validação baseada em Levenshtein de cerca de 7 milhões de registros de estudantes contra a base da Receita Federal do Brasil, escolhendo o limiar de similaridade conforme a capacidade de revisão manual (80%).',
       },
       'blucher-2018': {
         title: 'A internalização do conhecimento em energia solar fotovoltaica por meio da gamificação de Ambientes Virtuais de Ensino e de Aprendizagem',
@@ -201,7 +196,6 @@ export default {
     },
     projects: {
       serena: 'plataforma de cuidados paliativos',
-      nanoncore: 'gestão de telecom ISP',
       voz: 'IA de voz para português brasileiro',
     },
   },

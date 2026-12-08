@@ -25,7 +25,6 @@ export default {
     },
     entries: {
       serena: { description: 'Clinical coordination platform for Brazilian hospice and palliative care teams, built with my sister for her geriatrics residency thesis. ESAS-r, PPS, and PAINAD assessments, medication tracking, multi-team workflows, family portals, and AI-assisted clinical notes. LGPD and ANVISA compliant. Portuguese interface.' },
-      nanoncore: { description: 'Telecom and ISP management platform. GPON fiber management, equipment provisioning, real-time network monitoring via SNMP/SSH, and metrics dashboards.' },
       voz: { description: 'Self-hosted voice conversational AI for Brazilian Portuguese and Rioplatense Spanish. Pipelined LLM + TTS streaming so the user hears audio before the model finishes thinking. Runs entirely on local hardware.' },
       clustering_utils: { description: 'Reusable clustering benchmark and visualization toolkit for Python.' },
       db_toolkit: { description: 'Lightweight Python toolkit for PostgreSQL via SSH with parallel SQL execution and connection pooling.' },
@@ -113,10 +112,6 @@ export default {
         title: 'Serena',
         description: 'Digital platform for hospice and palliative care coordination in Brazil, built with my sister for her geriatrics residency thesis. Handles clinical assessments (ESAS-r, PPS, PAINAD), medication tracking, team coordination, family portals, and AI-assisted clinical decisions. LGPD and ANVISA compliant. Interface in Portuguese.',
       },
-      'nanoncore-2025': {
-        title: 'nanoncore',
-        description: 'Telecom and ISP management platform. GPON fiber management, equipment provisioning, real-time network monitoring via SNMP/SSH, and metrics dashboards.',
-      },
       'voz-2026': {
         title: 'voz',
         description: 'Self-hosted voice conversational AI for Brazilian Portuguese and Rioplatense Spanish. Pipelined LLM + TTS streaming so the user hears audio before the model finishes thinking. Runs entirely on local hardware. Open source.',
@@ -156,7 +151,7 @@ export default {
     entries: {
       'nature-2025': {
         title: 'Student dropout prediction through machine learning optimization: insights from moodle log data',
-        description: 'Applied advanced ML techniques (Random Forest, XGBoost) to optimize dropout risk prediction from Moodle log data.',
+        description: 'Predicted student dropout and failure from Moodle logs with CatBoost, using ADASYN for class imbalance and NSGA-II multi-objective hyperparameter optimization.',
       },
       'springer-2025': {
         title: 'Understanding School Factors Related to Student Absenteeism in Brazilian Public High Schools: Insights for Educational Policy Through a Clustering Approach',
@@ -164,11 +159,11 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'Data quality frameworks for national educational databases, evaluating completeness, consistency, and accuracy at scale to inform government policy.',
+        description: 'DMAIC-based data quality program for Brazil\'s national high-school attendance database (SGP): seven case studies of validation rules, training and audits that reduced inconsistencies.',
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
-        description: 'Scalable string similarity algorithms (Levenshtein, Jaro-Winkler) applied to reconcile records across national educational databases with inconsistent identifiers.',
+        description: 'Levenshtein-based validation of about 7M student records against Brazil\'s Federal Revenue database, choosing the similarity threshold to match manual-review capacity (80%).',
       },
       'blucher-2018': {
         title: 'A internalização do conhecimento em energia solar fotovoltaica por meio da gamificação de Ambientes Virtuais de Ensino e de Aprendizagem',
@@ -201,7 +196,6 @@ export default {
     },
     projects: {
       serena: 'hospice care platform',
-      nanoncore: 'telecom ISP management',
       voz: 'voice AI for Brazilian Portuguese',
     },
   },

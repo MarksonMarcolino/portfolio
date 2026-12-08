@@ -13,14 +13,13 @@
 ## Current work
 
 - [Serena](https://serena.ia.br/): Clinical coordination platform for Brazilian hospice and palliative care teams. LGPD and ANVISA compliant. Live.
-- [nanoncore](https://nanoncore.com/): Telecom and ISP management platform. GPON fiber management, real-time network monitoring, metrics dashboards. Live.
 - [voz](https://github.com/MarksonMarcolino/voz): Self-hosted voice conversational AI for Brazilian Portuguese and Rioplatense Spanish. Open source.
 
 ## Recent roles
 
 - Data Engineer at Universidad Francisco de Vitoria, Madrid (Sep 2026 to present): builds and operates the university's data platform on AWS (Glue, Iceberg, Terraform, Airbyte), from source ingestion to a governed silver layer.
 - Data Engineer at Accenture, Madrid (Sep 2025 – Jan 2026): scalable data platforms on GCP, CI/CD via Terraform and Azure DevOps, ELT operationalization.
-- Data Scientist at NEES, São Paulo (Aug 2024 – Jul 2025): analyzed 10M+ student records, built geospatial dashboards across 5,000+ Brazilian schools.
+- Data Scientist at NEES, Maceió (remote) (Aug 2024 – Jul 2025): analyzed 10M+ student records, built geospatial dashboards across 5,000+ Brazilian schools.
 - Data Scientist at Eattasty, Lisbon (Apr 2023 – Feb 2024): advanced analytics in Dremio/MongoDB, BI dashboards across Metabase/Superset/Looker/Power BI.
 
 ## Stack

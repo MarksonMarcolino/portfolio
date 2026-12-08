@@ -12,7 +12,6 @@ useScrollReveal(sectionRef, '[data-reveal]', { y: 30, stagger: 0.12 })
 
 const projects = [
   { name: 'Serena', descKey: 'serena', url: 'https://serena.ia.br/' },
-  { name: 'nanoncore', descKey: 'nanoncore', url: 'https://nanoncore.com/' },
   { name: 'voz', descKey: 'voz', url: 'https://github.com/MarksonMarcolino/voz' },
 ]
 

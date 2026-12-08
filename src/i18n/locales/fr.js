@@ -25,7 +25,6 @@ export default {
     },
     entries: {
       serena: { description: 'Plateforme de coordination clinique pour les équipes brésiliennes de soins palliatifs, construite avec ma sœur pour sa thèse de résidence en gériatrie. Évaluations ESAS-r, PPS et PAINAD, suivi des médicaments, flux multi-équipes, portails familiaux et notes cliniques assistées par IA. Conforme LGPD et ANVISA. Interface en portugais.' },
-      nanoncore: { description: 'Plateforme de gestion télécom et FAI. Gestion de la fibre GPON, provisionnement d\'équipements, surveillance réseau en temps réel via SNMP/SSH et tableaux de bord de métriques.' },
       voz: { description: 'IA conversationnelle vocale auto-hébergée pour le portugais brésilien et l\'espagnol rioplatense. Pipeline LLM + TTS en streaming pour que l\'utilisateur entende l\'audio avant que le modèle ait fini de réfléchir. Fonctionne entièrement sur du matériel local.' },
       clustering_utils: { description: 'Toolkit réutilisable de benchmark et de visualisation de clustering pour Python.' },
       db_toolkit: { description: 'Toolkit Python léger pour PostgreSQL via SSH avec exécution SQL parallèle et pool de connexions.' },
@@ -113,10 +112,6 @@ export default {
         title: 'Serena',
         description: 'Plateforme numérique de coordination des soins palliatifs et de l\'hospitalisation au Brésil, construite avec ma sœur pour sa thèse de résidence en gériatrie. Gère les évaluations cliniques (ESAS-r, PPS, PAINAD), le suivi des médicaments, la coordination d\'équipe, les portails familiaux et les décisions cliniques assistées par IA. Conforme LGPD et ANVISA.',
       },
-      'nanoncore-2025': {
-        title: 'nanoncore',
-        description: 'Plateforme de gestion télécom et FAI. Gestion de la fibre GPON, provisionnement d\'équipements, surveillance réseau en temps réel via SNMP/SSH et tableaux de bord de métriques.',
-      },
       'voz-2026': {
         title: 'voz',
         description: 'IA conversationnelle vocale auto-hébergée pour le portugais brésilien et l\'espagnol rioplatense. Pipeline LLM + TTS en streaming pour que l\'utilisateur entende l\'audio avant que le modèle ait fini de réfléchir. Fonctionne entièrement sur du matériel local. Open source.',
@@ -156,7 +151,7 @@ export default {
     entries: {
       'nature-2025': {
         title: 'Student dropout prediction through machine learning optimization: insights from moodle log data',
-        description: 'Application de techniques avancées de ML (Random Forest, XGBoost) pour optimiser la prédiction du risque de décrochage à partir des données de log Moodle.',
+        description: 'Prédiction du décrochage et de l\'échec des étudiants à partir des logs Moodle avec CatBoost, en utilisant ADASYN pour le déséquilibre des classes et l\'optimisation multi-objectif des hyperparamètres avec NSGA-II.',
       },
       'springer-2025': {
         title: 'Understanding School Factors Related to Student Absenteeism in Brazilian Public High Schools: Insights for Educational Policy Through a Clustering Approach',
@@ -164,11 +159,11 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'Frameworks de qualité des données pour les bases éducatives nationales, évaluant l\'exhaustivité, la cohérence et la précision à grande échelle pour informer les politiques publiques.',
+        description: 'Programme de qualité des données fondé sur DMAIC pour la base nationale de fréquentation du lycée au Brésil (SGP) : sept études de cas de règles de validation, de formations et d\'audits qui ont réduit les incohérences.',
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
-        description: 'Algorithmes évolutifs de similarité de chaînes (Levenshtein, Jaro-Winkler) appliqués pour réconcilier les enregistrements entre bases éducatives nationales aux identifiants incohérents.',
+        description: 'Validation fondée sur Levenshtein d\'environ 7 millions de dossiers d\'étudiants avec la base de données de la Receita Federal du Brésil, en choisissant le seuil de similarité selon la capacité de révision manuelle (80%).',
       },
       'blucher-2018': {
         title: 'A internalização do conhecimento em energia solar fotovoltaica por meio da gamificação de Ambientes Virtuais de Ensino e de Aprendizagem',
@@ -201,7 +196,6 @@ export default {
     },
     projects: {
       serena: 'plateforme de soins palliatifs',
-      nanoncore: 'gestion télécom FAI',
       voz: 'IA vocale pour le portugais brésilien',
     },
   },

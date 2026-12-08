@@ -55,6 +55,7 @@ export default {
     knowledge: 'Connaissances',
   },
   timeline: {
+    remote: "à distance",
     title: "Travail et études",
     subtitle: 'Emplois, formation et certifications',
     fullDescription: "Description complète",
@@ -159,11 +160,11 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'Programme de qualité des données fondé sur DMAIC pour la base nationale de fréquentation du lycée au Brésil (SGP) : sept études de cas de règles de validation, de formations et d\'audits qui ont réduit les incohérences.',
+        description: 'Programme de qualité des données inspiré du DMAIC pour la base nationale de fréquentation du lycée au Brésil (SGP) : sept études de cas de règles de validation, de formations et d\'audits qui ont réduit les incohérences.',
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
-        description: 'Validation fondée sur Levenshtein d\'environ 7 millions de dossiers d\'étudiants avec la base de données de la Receita Federal du Brésil, en choisissant le seuil de similarité selon la capacité de révision manuelle (80%).',
+        description: 'Validation fondée sur Levenshtein d\'environ 7 millions de dossiers d\'étudiants par croisement avec la base de données de la Receita Federal du Brésil, en choisissant le seuil de similarité selon la capacité de révision manuelle (80 %).',
       },
       'blucher-2018': {
         title: 'A internalização do conhecimento em energia solar fotovoltaica por meio da gamificação de Ambientes Virtuais de Ensino e de Aprendizagem',

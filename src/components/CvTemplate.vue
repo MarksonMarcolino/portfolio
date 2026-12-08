@@ -91,7 +91,7 @@ function formatDate(d) {
         </div>
         <div style="color: #555; font-size: 11px; margin-bottom: 3px;">
           {{ entry.org }}
-          <span v-if="entry.location"> · {{ entry.location }}</span>
+          <span v-if="entry.location"> · {{ entry.location }}<template v-if="entry.remote"> ({{ t('timeline.remote') }})</template></span>
         </div>
         <div v-if="t(`timeline.entries.${entry.id}.description`)" style="color: #444; font-size: 11px; line-height: 1.6;">
           {{ t(`timeline.entries.${entry.id}.description`) }}

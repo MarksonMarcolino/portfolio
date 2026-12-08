@@ -28,7 +28,7 @@ export const publications = [
     venue: 'dg.o 2025 – 26th Annual International Conference on Digital Government Research, PUCRS, Porto Alegre',
     year: 2025,
     role: 'co-author',
-    description: "DMAIC-based data quality program for Brazil's national high-school attendance database (SGP): seven case studies of validation rules, training and audits that reduced inconsistencies.",
+    description: "DMAIC-inspired data quality program for Brazil's national high-school attendance database (SGP): seven case studies of validation rules, training and audits that reduced inconsistencies.",
     tags: ['Data Quality', 'Education Policy'],
     url: 'https://doi.org/10.59490/dgo.2025.943',
   },

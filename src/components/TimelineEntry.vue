@@ -46,7 +46,7 @@ function isActiveStack(s) {
       <span>{{ entry.org }}</span>
       <span v-if="entry.location" class="flex items-center gap-1">
         <MapPin :size="11" />
-        {{ entry.location }}
+        {{ entry.location }}<template v-if="entry.remote"> ({{ t('timeline.remote') }})</template>
       </span>
       <span class="flex items-center gap-1">
         <Calendar :size="11" />

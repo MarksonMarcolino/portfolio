@@ -55,6 +55,7 @@ export default {
     knowledge: 'Working knowledge',
   },
   timeline: {
+    remote: "remote",
     title: "Work and study",
     subtitle: 'Work, education, and certifications',
     fullDescription: "Full description",
@@ -159,11 +160,11 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'DMAIC-based data quality program for Brazil\'s national high-school attendance database (SGP): seven case studies of validation rules, training and audits that reduced inconsistencies.',
+        description: "DMAIC-inspired data quality program for Brazil's national high-school attendance database (SGP): seven case studies of validation rules, training and audits that reduced inconsistencies.",
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
-        description: 'Levenshtein-based validation of about 7M student records against Brazil\'s Federal Revenue database, choosing the similarity threshold to match manual-review capacity (80%).',
+        description: "Levenshtein-based validation of about 7M student records against Brazil's Federal Revenue database, choosing the similarity threshold to match manual-review capacity (80%).",
       },
       'blucher-2018': {
         title: 'A internalização do conhecimento em energia solar fotovoltaica por meio da gamificação de Ambientes Virtuais de Ensino e de Aprendizagem',

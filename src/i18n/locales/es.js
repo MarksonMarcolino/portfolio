@@ -55,6 +55,7 @@ export default {
     knowledge: 'Conocimiento',
   },
   timeline: {
+    remote: "remoto",
     title: "Trabajo y estudios",
     subtitle: 'Trabajo, formación y certificaciones',
     fullDescription: "Descripción completa",
@@ -159,7 +160,7 @@ export default {
       },
       'dgo-2025-1': {
         title: "Ensuring Data Quality in National Educational Databases: Insights from Brazil's Centralized Database of High School Students' Data",
-        description: 'Programa de calidad de datos basado en DMAIC para la base nacional de asistencia de la educación secundaria de Brasil (SGP): siete estudios de caso de reglas de validación, capacitación y auditorías que redujeron las inconsistencias.',
+        description: 'Programa de calidad de datos inspirado en DMAIC para la base nacional de asistencia de la educación secundaria de Brasil (SGP): siete estudios de caso de reglas de validación, capacitación y auditorías que redujeron las inconsistencias.',
       },
       'dgo-2025-2': {
         title: 'Leveraging String Similarity Algorithms for Educational Data Validation: A Scalable Approach for Digital Governance',
